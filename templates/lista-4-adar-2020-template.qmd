@@ -1,29 +1,37 @@
 ---
 title: "Lista de Exercícios 4 - ADAR/UFSM"
 author: "Nome d@ alun@"
-date: "2021-01-22"
+date: "`r lubridate::today()`"
 format:
   html:
     embed-resources: true
 engine: knitr
 ---
 
-<!--
-Lista 4 original foi dividida em duas:
-uma com exercícios tidyr e outra com dplyr
--->
-
-
-
 
 
 ## Pré-requisitos
 
+
 **Pacotes necessários**
 
+```{r pcks}
+# carregue aqui os pacotes necessários para sua resolução
+```
 
 
 **Dados**
+
+```{r, eval=FALSE}
+arq_temp <- tempfile(fileext = ".RData")
+download.file(
+  "https://github.com/lhmet/adar-ufsm/blob/master/data/dados-lista-exerc4-cap9.RData?raw=true",
+  destfile = arq_temp,
+  mode = "wb"
+)
+# nome dos dados carregados para os exercícios
+print(load(arq_temp))
+```
 
 
 
